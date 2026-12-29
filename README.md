@@ -24,7 +24,7 @@
 | `FOR_TRANSLATORS.md` | Пошаговая инструкция для человека. |
 | `HANDOFF.md`, `translation_done.txt`, `proofreading_done.txt`, `proofreading/review_notes.md`, `proofreading/HANDOFF.md` | Точки передачи контекста между сменами агента и файлы прогресса (заполняются в работе). |
 
-## Как это работает (кратко)
+## Что и для чего нужно (кратко):
 
 1. **Извлечение.** `ast_extract.py` / GUI выгружает все реплики игры в таблицы
    `for_translate/<имя>_вычитка.md`; рядом собирается общий список персонажей
@@ -48,11 +48,12 @@
    `apply_fixes.py` → `check.py` до «0 ошибок». Спорные места агент собирает
    «волнами» в `proofreading/review_notes.md`, решение принимает человек.
 
-## Быстрый старт (команды)
-
+## Как начать перевод:
+Либо команда в BASH (cmd/PowerShaell)
 ```bash
 python Translater_AST/ast_gui.py     # всё через GUI: извлечь → шапки → импорт
 ```
+либо через запуск ast_gui.py
 
 CLI, если удобнее без интерфейса:
 
@@ -71,6 +72,7 @@ python Translater_AST/ast_import.py "script/файл.ast" "for_translate/фай�
 python harness/stats.py                                  # что переведено
 python harness/check.py for_translate/файл_вычитка.md    # проверка одного файла
 ```
+Либо вручную лезьте в папки и смотрите ручками.
 
 ## Примеры
 
